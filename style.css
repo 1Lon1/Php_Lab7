@@ -1,0 +1,300 @@
+/* ========== ОБЩИЕ СТИЛИ ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    color: #2c3e50;
+    background-color: #f8fafc;
+    line-height: 1.6;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(52, 152, 219, 0.15);
+}
+
+h1, h2 {
+    color: #2980b9;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+h1:after, h2:after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 70px;
+    height: 4px;
+    background-color: #f39c12;
+    border-radius: 2px;
+}
+
+/* ========== СТИЛИ ДЛЯ ФОРМЫ ВВОДА (input.php) ========== */
+.elements-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.elements-table td {
+    padding: 8px;
+}
+
+.element-label {
+    font-weight: 600;
+    color: #3498db;
+    width: 40px;
+    text-align: right;
+    padding-right: 15px;
+}
+
+.element-input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.element-input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #2c3e50;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    background: white;
+    cursor: pointer;
+}
+
+select:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+}
+
+.btn-secondary {
+    background-color: #f39c12;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #e67e22;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(243, 156, 18, 0.3);
+}
+
+.info-text {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f0f8ff;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #7f8c8d;
+    text-align: center;
+}
+
+/* ========== СТИЛИ ДЛЯ СТРАНИЦЫ РЕЗУЛЬТАТОВ (sort.php) ========== */
+.info-panel {
+    background-color: #f0f8ff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border-left: 5px solid #3498db;
+}
+
+.info-panel p {
+    margin: 8px 0;
+}
+
+.info-panel strong {
+    color: #2980b9;
+}
+
+.initial-array {
+    background-color: #e8f4fc;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-family: monospace;
+    font-size: 18px;
+    word-break: break-all;
+}
+
+.iteration {
+    background-color: #f9f9f9;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    border-left: 4px solid #f39c12;
+    font-family: monospace;
+}
+
+.iteration-num {
+    font-weight: bold;
+    color: #e67e22;
+}
+
+.iteration-message {
+    color: #7f8c8d;
+    font-size: 14px;
+}
+
+.array-state {
+    font-family: 'Courier New', monospace;
+    font-size: 16px;
+    color: #2c3e50;
+    margin-top: 5px;
+    word-break: break-all;
+}
+
+.summary {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.summary p {
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+.summary strong {
+    color: #f39c12;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: all 0.3s;
+}
+
+.back-link:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 2px dashed #e0e0e0;
+}
+
+.result-array {
+    background-color: #e8f8f0;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+    font-family: monospace;
+    font-size: 18px;
+    border-left: 5px solid #27ae60;
+}
+
+/* ========== АДАПТАЦИЯ ========== */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    
+    .container {
+        padding: 20px;
+    }
+    
+    .buttons {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+    
+    .elements-table td {
+        display: block;
+        padding: 5px;
+    }
+    
+    .element-label {
+        text-align: left;
+        width: auto;
+    }
+    
+    .iteration {
+        font-size: 14px;
+        overflow-x: auto;
+    }
+    
+    .array-state {
+        font-size: 12px;
+        white-space: pre-wrap;
+    }
+    
+    .summary p {
+        font-size: 14px;
+    }
+}
